@@ -1,0 +1,22 @@
+# Only reviewed application files belong in this public repository.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/Library.swift
+!/Engines.swift
+!/Native/
+/Native/*
+!/Native/WineProfile.swift
+!/Tests/
+/Tests/*
+!/Tests/main.swift
+!/Tests/localization.cjs
+!/Localization.cjs
+!/Overlay.cjs
+!/Tyrano.cjs
+!/汉化说明.md
+!/Dusk.png
+!/Star.png
+!/build.sh
+!/icon.sh
